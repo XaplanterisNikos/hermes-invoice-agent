@@ -1,0 +1,31 @@
+# --- Secrets: real API keys never go to git ---
+.env
+.env.*
+# Keep the example file, which holds placeholder keys only
+!.env.example
+
+# --- Python ---
+# Bytecode caches created when scripts run
+__pycache__/
+*.py[cod]
+# Virtual environments (each one is recreated from requirements.txt)
+.venv/
+venv/
+
+# --- Testing ---
+.pytest_cache/
+
+# --- IDE settings (PyCharm, VS Code) ---
+.idea/
+.vscode/
+
+# --- Generated output from course scripts ---
+# Cost log written by the week06 scripts; no secrets, but it is local output
+costs.csv
+
+# --- Office lock files (created while the .docx is open in Word) ---
+~$*
+
+# --- OS files ---
+Thumbs.db
+.DS_Store
