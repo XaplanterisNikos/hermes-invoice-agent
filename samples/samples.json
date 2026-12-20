@@ -5,7 +5,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1003",
+    "Number": "1001",
     "IssueDate": "2026-09-01T09:38:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -172,7 +172,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1001",
+    "Number": "1002",
     "IssueDate": "2026-09-01T11:27:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -403,7 +403,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1004",
+    "Number": "1003",
     "IssueDate": "2026-09-01T12:38:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -592,7 +592,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1002",
+    "Number": "1004",
     "IssueDate": "2026-09-01T12:53:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -1927,7 +1927,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1015",
+    "Number": "1011",
     "IssueDate": "2026-09-04T08:21:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -2122,7 +2122,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1014",
+    "Number": "1012",
     "IssueDate": "2026-09-04T08:26:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -2568,7 +2568,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1012",
+    "Number": "1014",
     "IssueDate": "2026-09-04T10:57:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -2813,7 +2813,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1011",
+    "Number": "1015",
     "IssueDate": "2026-09-04T13:19:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -3064,7 +3064,7 @@
     "InvoiceType": "5.1",
     "DocumentType": "ΠΙΣΤΩΤΙΚΟ ΤΙΜΟΛΟΓΙΟ - ΣΥΣΧΕΤΙΖΟΜΕΝΟ",
     "Series": "ΠΙΣ",
-    "Number": "3",
+    "Number": "1",
     "IssueDate": "2026-09-04T14:37:00",
     "RelativeDocuments": [
       400000100166
@@ -4085,7 +4085,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1022",
+    "Number": "1020",
     "IssueDate": "2026-09-08T11:57:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -4294,7 +4294,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1020",
+    "Number": "1021",
     "IssueDate": "2026-09-08T15:53:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -4511,7 +4511,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1021",
+    "Number": "1022",
     "IssueDate": "2026-09-08T16:24:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -4658,7 +4658,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1024",
+    "Number": "1023",
     "IssueDate": "2026-09-09T13:13:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -4923,7 +4923,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1023",
+    "Number": "1024",
     "IssueDate": "2026-09-09T15:52:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -5070,7 +5070,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1031",
+    "Number": "1025",
     "IssueDate": "2026-09-10T08:02:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -5301,7 +5301,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1030",
+    "Number": "1026",
     "IssueDate": "2026-09-10T08:41:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -5685,7 +5685,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1026",
+    "Number": "1028",
     "IssueDate": "2026-09-10T09:54:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -5950,7 +5950,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1025",
+    "Number": "1029",
     "IssueDate": "2026-09-10T12:12:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -6167,7 +6167,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1029",
+    "Number": "1030",
     "IssueDate": "2026-09-10T12:55:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -6314,7 +6314,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1028",
+    "Number": "1031",
     "IssueDate": "2026-09-10T16:36:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -6481,7 +6481,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1034",
+    "Number": "1032",
     "IssueDate": "2026-09-11T10:58:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -6712,7 +6712,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1035",
+    "Number": "1033",
     "IssueDate": "2026-09-11T11:52:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -6977,7 +6977,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1036",
+    "Number": "1034",
     "IssueDate": "2026-09-11T12:14:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -7228,7 +7228,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1032",
+    "Number": "1035",
     "IssueDate": "2026-09-11T13:31:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -7375,7 +7375,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1033",
+    "Number": "1036",
     "IssueDate": "2026-09-11T14:13:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -7717,7 +7717,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1041",
+    "Number": "1038",
     "IssueDate": "2026-09-14T08:31:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -7934,7 +7934,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1040",
+    "Number": "1039",
     "IssueDate": "2026-09-14T08:42:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -8123,7 +8123,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1039",
+    "Number": "1040",
     "IssueDate": "2026-09-14T09:16:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -8270,7 +8270,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1038",
+    "Number": "1041",
     "IssueDate": "2026-09-14T15:15:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -8640,7 +8640,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1044",
+    "Number": "1043",
     "IssueDate": "2026-09-16T10:27:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -8787,7 +8787,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1043",
+    "Number": "1044",
     "IssueDate": "2026-09-16T16:42:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -9194,7 +9194,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1050",
+    "Number": "1046",
     "IssueDate": "2026-09-21T08:51:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -9879,7 +9879,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1046",
+    "Number": "1049",
     "IssueDate": "2026-09-21T15:00:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -10082,7 +10082,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1049",
+    "Number": "1050",
     "IssueDate": "2026-09-21T16:30:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -10494,7 +10494,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1053",
+    "Number": "1052",
     "IssueDate": "2026-09-22T15:47:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -10669,7 +10669,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1052",
+    "Number": "1053",
     "IssueDate": "2026-09-22T16:59:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -10920,7 +10920,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1058",
+    "Number": "1054",
     "IssueDate": "2026-09-24T10:02:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -11123,7 +11123,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1054",
+    "Number": "1055",
     "IssueDate": "2026-09-24T10:14:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -11326,7 +11326,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1060",
+    "Number": "1056",
     "IssueDate": "2026-09-24T10:36:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -11473,7 +11473,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1056",
+    "Number": "1057",
     "IssueDate": "2026-09-24T12:00:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -11634,7 +11634,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1055",
+    "Number": "1058",
     "IssueDate": "2026-09-24T13:34:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -12018,7 +12018,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1057",
+    "Number": "1060",
     "IssueDate": "2026-09-24T15:03:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -12444,7 +12444,7 @@
     "InvoiceType": "5.1",
     "DocumentType": "ΠΙΣΤΩΤΙΚΟ ΤΙΜΟΛΟΓΙΟ - ΣΥΣΧΕΤΙΖΟΜΕΝΟ",
     "Series": "ΠΙΣ",
-    "Number": "1",
+    "Number": "3",
     "IssueDate": "2026-09-28T10:25:00",
     "RelativeDocuments": [
       400000100788
@@ -12509,7 +12509,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1063",
+    "Number": "1062",
     "IssueDate": "2026-09-28T11:14:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -12746,7 +12746,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1062",
+    "Number": "1063",
     "IssueDate": "2026-09-28T16:55:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -13172,7 +13172,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1066",
+    "Number": "1065",
     "IssueDate": "2026-10-01T11:13:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -13353,7 +13353,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1065",
+    "Number": "1066",
     "IssueDate": "2026-10-01T11:30:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -13576,7 +13576,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1069",
+    "Number": "1067",
     "IssueDate": "2026-10-01T12:48:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -13771,7 +13771,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1067",
+    "Number": "1068",
     "IssueDate": "2026-10-01T13:37:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -14002,7 +14002,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1068",
+    "Number": "1069",
     "IssueDate": "2026-10-01T16:19:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -14336,7 +14336,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1072",
+    "Number": "1071",
     "IssueDate": "2026-10-05T08:40:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -14517,7 +14517,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1071",
+    "Number": "1072",
     "IssueDate": "2026-10-05T12:04:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -14893,7 +14893,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1078",
+    "Number": "1074",
     "IssueDate": "2026-10-06T09:18:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -15054,7 +15054,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1077",
+    "Number": "1075",
     "IssueDate": "2026-10-06T10:47:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -15452,7 +15452,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1079",
+    "Number": "1077",
     "IssueDate": "2026-10-06T13:45:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -15613,7 +15613,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1075",
+    "Number": "1078",
     "IssueDate": "2026-10-06T14:08:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -15844,7 +15844,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1074",
+    "Number": "1079",
     "IssueDate": "2026-10-06T15:09:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -16005,7 +16005,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1083",
+    "Number": "1080",
     "IssueDate": "2026-10-07T10:03:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -16236,7 +16236,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1082",
+    "Number": "1081",
     "IssueDate": "2026-10-07T14:48:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -16445,7 +16445,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1084",
+    "Number": "1082",
     "IssueDate": "2026-10-07T15:42:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -16710,7 +16710,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1081",
+    "Number": "1083",
     "IssueDate": "2026-10-07T15:59:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -16947,7 +16947,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1080",
+    "Number": "1084",
     "IssueDate": "2026-10-07T16:28:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -17094,7 +17094,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1086",
+    "Number": "1085",
     "IssueDate": "2026-10-08T11:00:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -17283,7 +17283,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1085",
+    "Number": "1086",
     "IssueDate": "2026-10-08T12:50:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -17737,7 +17737,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1089",
+    "Number": "1088",
     "IssueDate": "2026-10-09T14:23:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -17974,7 +17974,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1090",
+    "Number": "1089",
     "IssueDate": "2026-10-09T14:29:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -18141,7 +18141,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1088",
+    "Number": "1090",
     "IssueDate": "2026-10-09T16:16:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -18539,7 +18539,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1093",
+    "Number": "1092",
     "IssueDate": "2026-10-12T11:34:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -18748,7 +18748,7 @@
     "InvoiceType": "5.1",
     "DocumentType": "ΠΙΣΤΩΤΙΚΟ ΤΙΜΟΛΟΓΙΟ - ΣΥΣΧΕΤΙΖΟΜΕΝΟ",
     "Series": "ΠΙΣ",
-    "Number": "5",
+    "Number": "4",
     "IssueDate": "2026-10-12T14:02:00",
     "RelativeDocuments": [
       400000101900
@@ -18799,7 +18799,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1092",
+    "Number": "1093",
     "IssueDate": "2026-10-12T14:41:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -19272,7 +19272,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1098",
+    "Number": "1096",
     "IssueDate": "2026-10-13T11:43:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -19461,7 +19461,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1099",
+    "Number": "1097",
     "IssueDate": "2026-10-13T14:47:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -19698,7 +19698,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1097",
+    "Number": "1098",
     "IssueDate": "2026-10-13T15:39:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -19963,7 +19963,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1096",
+    "Number": "1099",
     "IssueDate": "2026-10-13T15:48:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -20208,7 +20208,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1102",
+    "Number": "1100",
     "IssueDate": "2026-10-14T11:24:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -20606,7 +20606,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1100",
+    "Number": "1102",
     "IssueDate": "2026-10-14T13:21:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -21277,7 +21277,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1106",
+    "Number": "1105",
     "IssueDate": "2026-10-19T08:25:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -21542,7 +21542,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1105",
+    "Number": "1106",
     "IssueDate": "2026-10-19T13:01:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -21765,7 +21765,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1108",
+    "Number": "1107",
     "IssueDate": "2026-10-20T15:47:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -21968,7 +21968,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1107",
+    "Number": "1108",
     "IssueDate": "2026-10-20T16:48:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -22191,7 +22191,7 @@
     "InvoiceType": "5.1",
     "DocumentType": "ΠΙΣΤΩΤΙΚΟ ΤΙΜΟΛΟΓΙΟ - ΣΥΣΧΕΤΙΖΟΜΕΝΟ",
     "Series": "ΠΙΣ",
-    "Number": "6",
+    "Number": "5",
     "IssueDate": "2026-10-21T13:44:00",
     "RelativeDocuments": [
       400000102403
@@ -22473,7 +22473,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1111",
+    "Number": "1110",
     "IssueDate": "2026-10-22T13:38:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -22648,7 +22648,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1110",
+    "Number": "1111",
     "IssueDate": "2026-10-22T13:48:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -23110,7 +23110,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1114",
+    "Number": "1113",
     "IssueDate": "2026-10-23T13:22:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -23305,7 +23305,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1113",
+    "Number": "1114",
     "IssueDate": "2026-10-23T14:59:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -23458,7 +23458,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1116",
+    "Number": "1115",
     "IssueDate": "2026-10-26T08:46:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -23633,7 +23633,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1118",
+    "Number": "1116",
     "IssueDate": "2026-10-26T13:38:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -23878,7 +23878,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1115",
+    "Number": "1117",
     "IssueDate": "2026-10-26T14:05:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -24059,7 +24059,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1117",
+    "Number": "1118",
     "IssueDate": "2026-10-26T14:08:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -24254,7 +24254,7 @@
     "InvoiceType": "5.1",
     "DocumentType": "ΠΙΣΤΩΤΙΚΟ ΤΙΜΟΛΟΓΙΟ - ΣΥΣΧΕΤΙΖΟΜΕΝΟ",
     "Series": "ΠΙΣ",
-    "Number": "4",
+    "Number": "6",
     "IssueDate": "2026-10-27T16:12:00",
     "RelativeDocuments": [
       400000102598
@@ -24584,7 +24584,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1121",
+    "Number": "1120",
     "IssueDate": "2026-10-29T12:52:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -24765,7 +24765,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1120",
+    "Number": "1121",
     "IssueDate": "2026-10-29T13:42:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -25002,7 +25002,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1125",
+    "Number": "1122",
     "IssueDate": "2026-10-30T10:06:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -25149,7 +25149,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1127",
+    "Number": "1123",
     "IssueDate": "2026-10-30T11:19:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -25366,7 +25366,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1122",
+    "Number": "1124",
     "IssueDate": "2026-10-30T12:15:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -25513,7 +25513,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1123",
+    "Number": "1125",
     "IssueDate": "2026-10-30T14:34:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -26023,7 +26023,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1124",
+    "Number": "1127",
     "IssueDate": "2026-10-30T14:59:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -26218,7 +26218,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1130",
+    "Number": "1128",
     "IssueDate": "2026-11-03T08:04:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -26365,7 +26365,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1131",
+    "Number": "1129",
     "IssueDate": "2026-11-03T09:37:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -26546,7 +26546,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1129",
+    "Number": "1130",
     "IssueDate": "2026-11-03T10:14:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -26741,7 +26741,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1128",
+    "Number": "1131",
     "IssueDate": "2026-11-03T15:21:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -27161,7 +27161,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1135",
+    "Number": "1133",
     "IssueDate": "2026-11-04T11:13:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -27587,7 +27587,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1133",
+    "Number": "1135",
     "IssueDate": "2026-11-04T11:52:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -27776,7 +27776,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1137",
+    "Number": "1136",
     "IssueDate": "2026-11-05T14:52:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -28027,7 +28027,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1136",
+    "Number": "1137",
     "IssueDate": "2026-11-05T15:58:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -28272,7 +28272,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1140",
+    "Number": "1138",
     "IssueDate": "2026-11-06T08:01:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -28461,7 +28461,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1138",
+    "Number": "1139",
     "IssueDate": "2026-11-06T10:43:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -28698,7 +28698,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1143",
+    "Number": "1140",
     "IssueDate": "2026-11-06T12:44:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -28943,7 +28943,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1139",
+    "Number": "1141",
     "IssueDate": "2026-11-06T13:05:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -29327,7 +29327,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1141",
+    "Number": "1143",
     "IssueDate": "2026-11-06T16:55:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -29494,7 +29494,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1145",
+    "Number": "1144",
     "IssueDate": "2026-11-09T12:41:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -29711,7 +29711,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1144",
+    "Number": "1145",
     "IssueDate": "2026-11-09T13:53:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -30728,7 +30728,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1151",
+    "Number": "1150",
     "IssueDate": "2026-11-12T09:16:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -30945,7 +30945,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1152",
+    "Number": "1151",
     "IssueDate": "2026-11-12T10:55:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -31092,7 +31092,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1150",
+    "Number": "1152",
     "IssueDate": "2026-11-12T15:31:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -31412,7 +31412,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1155",
+    "Number": "1154",
     "IssueDate": "2026-11-16T09:35:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -31663,7 +31663,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1154",
+    "Number": "1155",
     "IssueDate": "2026-11-16T12:10:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -32444,7 +32444,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1159",
+    "Number": "1158",
     "IssueDate": "2026-11-17T10:02:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -32661,7 +32661,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1158",
+    "Number": "1159",
     "IssueDate": "2026-11-17T10:22:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -32926,7 +32926,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1162",
+    "Number": "1160",
     "IssueDate": "2026-11-18T10:25:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -33073,7 +33073,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1160",
+    "Number": "1161",
     "IssueDate": "2026-11-18T12:18:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -33290,7 +33290,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1161",
+    "Number": "1162",
     "IssueDate": "2026-11-18T12:54:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -33716,7 +33716,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1165",
+    "Number": "1164",
     "IssueDate": "2026-11-19T12:13:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -33925,7 +33925,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1167",
+    "Number": "1165",
     "IssueDate": "2026-11-19T14:19:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -34275,7 +34275,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1168",
+    "Number": "1167",
     "IssueDate": "2026-11-19T15:37:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -34450,7 +34450,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1164",
+    "Number": "1168",
     "IssueDate": "2026-11-19T16:16:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -34910,7 +34910,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1174",
+    "Number": "1170",
     "IssueDate": "2026-11-23T09:29:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -35175,7 +35175,7 @@
     "InvoiceType": "5.1",
     "DocumentType": "ΠΙΣΤΩΤΙΚΟ ΤΙΜΟΛΟΓΙΟ - ΣΥΣΧΕΤΙΖΟΜΕΝΟ",
     "Series": "ΠΙΣ",
-    "Number": "9",
+    "Number": "7",
     "IssueDate": "2026-11-23T12:16:00",
     "RelativeDocuments": [
       400000103212
@@ -35254,7 +35254,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1173",
+    "Number": "1171",
     "IssueDate": "2026-11-23T12:55:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -35421,7 +35421,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1170",
+    "Number": "1172",
     "IssueDate": "2026-11-23T14:12:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -35672,7 +35672,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1172",
+    "Number": "1173",
     "IssueDate": "2026-11-23T14:13:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -35833,7 +35833,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1171",
+    "Number": "1174",
     "IssueDate": "2026-11-23T15:07:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -36070,7 +36070,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1178",
+    "Number": "1175",
     "IssueDate": "2026-11-24T09:14:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -36781,7 +36781,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1175",
+    "Number": "1178",
     "IssueDate": "2026-11-24T14:05:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -37004,7 +37004,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1182",
+    "Number": "1179",
     "IssueDate": "2026-11-25T08:50:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -37500,7 +37500,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1183",
+    "Number": "1181",
     "IssueDate": "2026-11-25T11:00:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -37689,7 +37689,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1184",
+    "Number": "1182",
     "IssueDate": "2026-11-25T12:39:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -37884,7 +37884,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1181",
+    "Number": "1183",
     "IssueDate": "2026-11-25T15:11:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -38115,7 +38115,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1179",
+    "Number": "1184",
     "IssueDate": "2026-11-25T16:16:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -38324,7 +38324,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1186",
+    "Number": "1185",
     "IssueDate": "2026-11-26T09:31:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -38527,7 +38527,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1187",
+    "Number": "1186",
     "IssueDate": "2026-11-26T12:05:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -38674,7 +38674,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1185",
+    "Number": "1187",
     "IssueDate": "2026-11-26T13:22:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -39240,7 +39240,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1191",
+    "Number": "1190",
     "IssueDate": "2026-11-30T08:05:00",
     "RelativeDocuments": [],
     "Issuer": {
@@ -39415,7 +39415,7 @@
     "InvoiceType": "5.1",
     "DocumentType": "ΠΙΣΤΩΤΙΚΟ ΤΙΜΟΛΟΓΙΟ - ΣΥΣΧΕΤΙΖΟΜΕΝΟ",
     "Series": "ΠΙΣ",
-    "Number": "7",
+    "Number": "9",
     "IssueDate": "2026-11-30T08:35:00",
     "RelativeDocuments": [
       400000104178
@@ -39480,7 +39480,7 @@
     "InvoiceType": "1.1",
     "DocumentType": "ΤΙΜΟΛΟΓΙΟ ΠΩΛΗΣΗΣ",
     "Series": "Α",
-    "Number": "1190",
+    "Number": "1191",
     "IssueDate": "2026-11-30T14:52:00",
     "RelativeDocuments": [],
     "Issuer": {
