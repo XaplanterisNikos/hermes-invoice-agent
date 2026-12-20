@@ -1,4 +1,5 @@
-"""Week 5 style: a question becomes a Query, and the code runs the matching tool.
+"""Week 5 style: a question becomes a Query, the code runs the matching tool,
+and the model explains the result in plain Greek.
 
 Usage (from experiments/week05):
         python ask.py "Πόσο ΦΠΑ είχα τον Οκτώβριο;"
@@ -7,8 +8,7 @@ Usage (from experiments/week05):
 import json
 import os
 import sys
-import tools
-from hermes_query import extract_query
+from hermes_query import extract_query, run_tool, explain
 
 args = sys.argv[1:]
 model = os.getenv("MODEL", "anthropic/claude-haiku-5-5")
@@ -19,22 +19,15 @@ question = "Πόσο ΦΠΑ είχα τον Οκτώβριο;"
 if len(args) > 0:
     question = args[0]
 
+# 1. Question -> Query (LLM)
 query, seconds, cost = extract_query(question, model=model)
 print(query.model_dump_json(indent=2))
-print(f"\n[{model}] {seconds:.1f}s | ${cost:.6f}\n")
 
-# Routing: the Query decides which read-only tool runs
-if query.intent == "refused":
-    result = "Ο Ερμής μόνο διαβάζει: δεν εκδίδει, δεν ακυρώνει και δεν αλλάζει παραστατικά."
-elif query.intent == "count_documents":
-    result = tools.count_documents(query.period_from, query.period_to)
-elif query.intent == "totals":
-    result = tools.get_totals(query.period_from, query.period_to)
-elif query.intent == "top_items":
-    result = tools.top_items(query.period_from, query.period_to, metric=query.metric or "quantity")
-elif query.intent == "price_range":
-    result = tools.price_range(query.item or "", query.period_from, query.period_to)
-else:
-    result = tools.no_profit_items(query.period_from, query.period_to)
-
+# 2. Query -> numbers (code, no LLM)
+result = run_tool(query)
 print(json.dumps(result, ensure_ascii=False, indent=2))
+
+# 3. Numbers -> answer in plain Greek (LLM)
+answer, seconds2, cost2 = explain(question, result, model=model)
+print("\n" + answer)
+print(f"\n[{model}] {seconds + seconds2:.1f}s | ${cost + cost2:.6f}")
