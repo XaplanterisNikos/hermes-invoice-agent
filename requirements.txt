@@ -1,0 +1,13 @@
+# LLM access through one interface for all providers (Anthropic, OpenAI, Ollama)
+litellm
+# Loads settings.env and .env into environment variables
+python-dotenv
+# Retry helper used by the course code
+tenacity
+# Data models and validation (the Query model of step 3)
+pydantic
+# API for the final form of the project
+fastapi
+uvicorn
+# Unit tests (test_tools.py) and evals
+pytest
