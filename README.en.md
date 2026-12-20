@@ -64,6 +64,14 @@ The tests are in [`experiments/week05/eval_cases.json`](experiments/week05/eval_
 
 < 1 cent per question (measured: about $0.0002 to understand the question with Haiku) · < 5 seconds per answer (measured: about 1 second to understand the question) · the numbers are computed by code, not by the model · the data is synthetic, so a cloud model is allowed. With real data, anonymisation would be needed before anything goes to the cloud, because the local gemma3:4b scored only 32% on the tests (against 100% for Haiku).
 
+## 9. Cost and memory
+
+- **Memory:** summary, storing "Query + answer" for every turn. Follow-up questions ("and the credit notes?", "the first of those") need memory. In a 10-turn test conversation: full 10/10, summary 10/10, window 9/10 (it gave the VAT of the wrong month, with no error). Summary keeps the size bounded (turn 10: 3,413 tokens against 4,766 for full). The explain step runs without history.
+- **Cache:** the fixed prefix is the instructions plus the Query schema, ≈1,700 tokens (measured), above the 512-token minimum of Claude Haiku 5.5 (Anthropic, `cache_control`). Not enabled yet; it is the next experiment.
+- **Cost (Claude Haiku 5.5, $0.10 / $0.50 per 1M tokens, 22 working days):** measured: one 10-question conversation (20 calls + 2 summaries) costs $0.0067, with ≈1,660 input and ≈220 output tokens per call. Assumption: one such conversation per user per day. So ≈$0.15 per user per month and ≈$147 per month for 1,000 users.
+- **Spending limit:** in code, a limit per conversation (`--budget`, default $0.10): when it is exceeded, the conversation stops. Every call is logged to `costs.csv`. In the provider account: a $5 monthly spend limit will be set.
+- **Check:** the numbers are measured from `costs.csv` (166 calls, $0.046 for all experiments), including instructions, history and summaries · 0 retries in 82 extract calls · almost half of the cost (44%) is the explain step, because of its output (output costs 5× input), so the next improvement is shorter answers · slide 41 uses $1 / $5 (the Haiku 4.5 price), which would give 10× the cost.
+
 ## Repository layout
 
 ```
@@ -78,14 +86,20 @@ HermesInvoiceAgent/
 │   ├── README.md        # fields and rules
 │   └── samples.json     # the 200 documents
 └── experiments/
-    └── week05/          # prototype following the week 5 pattern
-        ├── tools.py         # the tools: all arithmetic, no LLM
-        ├── test_tools.py    # tests for the tools (pytest)
-        ├── hermes_query.py  # question → Query, run tool, answer
-        ├── ask.py           # one question from the command line
-        ├── eval_cases.json  # the 10 tests
-        ├── run_eval.py      # score over the tests
-        └── judge.py         # LLM judge for the final answer
+    ├── week05/          # prototype following the week 5 pattern
+    │   ├── tools.py         # the tools: all arithmetic, no LLM
+    │   ├── test_tools.py    # tests for the tools (pytest)
+    │   ├── hermes_query.py  # question → Query, run tool, answer
+    │   ├── ask.py           # one question from the command line
+    │   ├── eval_cases.json  # the 10 tests
+    │   ├── run_eval.py      # score over the tests
+    │   └── judge.py         # LLM judge for the final answer
+    └── week06/          # memory, cost and limits (lecture 11)
+        ├── tools.py         # copy of the week05 tools
+        ├── hermes_memory.py # calls with cost logging, extract with history, window, summary
+        ├── chat_hermes.py   # conversation with a memory strategy and a spending limit
+        ├── conversation.txt # 10 questions with follow-ups, to test memory
+        └── costs_report.py  # costs.csv totals per step
 ```
 
 ## Running
@@ -98,4 +112,10 @@ HermesInvoiceAgent/
    python ask.py "Πόσο ΦΠΑ είχα τον Οκτώβριο;"
    python run_eval.py
    python judge.py
+   ```
+4. From the `experiments/week06` folder:
+   ```
+   python chat_hermes.py --auto --strategy summary
+   python chat_hermes.py --auto --strategy window
+   python costs_report.py
    ```
